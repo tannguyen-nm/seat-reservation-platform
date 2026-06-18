@@ -1,0 +1,29 @@
+{
+  "grammarly.selectors": [
+    {
+      "language": "markdown",
+      "scheme": "file"
+    }
+  ],
+  "workbench.colorCustomizations": {
+    "activityBar.activeBackground": "#ff934b",
+    "activityBar.background": "#ff934b",
+    "activityBar.foreground": "#15202b",
+    "activityBar.inactiveForeground": "#15202b99",
+    "activityBarBadge.background": "#dfffec",
+    "activityBarBadge.foreground": "#15202b",
+    "commandCenter.border": "#15202b99",
+    "sash.hoverBorder": "#ff934b",
+    "statusBar.background": "#ff7518",
+    "statusBar.foreground": "#15202b",
+    "statusBarItem.hoverBackground": "#e45c00",
+    "statusBarItem.remoteBackground": "#ff7518",
+    "statusBarItem.remoteForeground": "#15202b",
+    "titleBar.activeBackground": "#ff7518",
+    "titleBar.activeForeground": "#15202b",
+    "titleBar.inactiveBackground": "#ff751899",
+    "titleBar.inactiveForeground": "#15202b99"
+  },
+  "peacock.color": "#FF7518",
+  "security.workspace.trust.enabled": false
+}

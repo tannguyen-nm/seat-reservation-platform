@@ -1,0 +1,56 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id           String        @id @default(cuid())
+  email        String        @unique
+  passwordHash String
+  createdAt    DateTime      @default(now())
+  reservations Reservation[]
+}
+
+model Seat {
+  id           String        @id @default(cuid())
+  number       Int           @unique
+  reservations Reservation[]
+}
+
+model Reservation {
+  id              String            @id @default(cuid())
+  seatId          String
+  userId          String
+  status          ReservationStatus
+  paymentId       String?
+  stripeSessionId String?           @unique
+  expiresAt       DateTime
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+  seat            Seat              @relation(fields: [seatId], references: [id])
+  user            User              @relation(fields: [userId], references: [id])
+
+  @@index([seatId, status])
+  @@index([status, expiresAt])
+}
+
+model OutboxEvent {
+  id          String    @id @default(cuid())
+  eventType   String
+  aggregateId String
+  payload     Json
+  processedAt DateTime?
+  createdAt   DateTime  @default(now())
+
+  @@index([processedAt, createdAt])
+}
+
+enum ReservationStatus {
+  PENDING
+  CONFIRMED
+  FAILED
+  EXPIRED
+}

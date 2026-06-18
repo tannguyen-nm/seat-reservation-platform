@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch HrsPractice.Api",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/HrsPractice.Api/bin/Debug/net8.0/HrsPractice.Api.dll",
+      "cwd": "${workspaceFolder}/src/HrsPractice.Api",
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://localhost:5155",
+        "DOTNET_ROOT": "/opt/homebrew/opt/dotnet@8/libexec",
+        "PATH": "/opt/homebrew/opt/dotnet@8/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "console": "internalConsole",
+      "checkForDevCert": false,
+      "launchBrowser": {
+        "enabled": false
+      },
+      "logging": {
+        "engineLogging": true,
+        "traceResponse": true
+      }
+    },
+    {
+      "name": "Attach HrsPractice.Api",
+      "type": "coreclr",
+      "request": "attach",
+      "processName": "HrsPractice.Api"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "prompt-master",
+  "description": "Generates optimized prompts for AI tools (LLM, Cursor, Midjourney, image AI, video AI, coding agents, etc.)",
+  "version": "1.7.0"
+}

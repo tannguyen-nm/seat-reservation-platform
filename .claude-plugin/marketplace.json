@@ -1,0 +1,46 @@
+{
+  "name": "iaasm",
+  "description": "IAASM coding convention and prompt-engineering skills for Claude Code",
+  "owner": {
+    "name": "Tan Nguyen",
+    "email": "tannguyen1009@gmail.com"
+  },
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "typescript-convention",
+      "source": "./plugins/typescript-convention",
+      "description": "TypeScript naming, syntax, logic, and type conventions for Papaya projects"
+    },
+    {
+      "name": "react-convention",
+      "source": "./plugins/react-convention",
+      "description": "React component, hooks, conditional rendering, and routing conventions"
+    },
+    {
+      "name": "react-native-convention",
+      "source": "./plugins/react-native-convention",
+      "description": "React Native conventions for Papaya mobile apps"
+    },
+    {
+      "name": "hasura-graphql-convention",
+      "source": "./plugins/hasura-graphql-convention",
+      "description": "Hasura database, permissions, and GraphQL conventions"
+    },
+    {
+      "name": "nodejs-convention",
+      "source": "./plugins/nodejs-convention",
+      "description": "Node.js error handling, promises, retry, logging, and date-time conventions"
+    },
+    {
+      "name": "ant-design-convention",
+      "source": "./plugins/ant-design-convention",
+      "description": "Ant Design notification, modal, and component usage conventions"
+    },
+    {
+      "name": "prompt-master",
+      "source": "./plugins/prompt-master",
+      "description": "Generates optimized prompts for AI tools (LLM, Cursor, Midjourney, image AI, video AI, coding agents, etc.)"
+    }
+  ]
+}
